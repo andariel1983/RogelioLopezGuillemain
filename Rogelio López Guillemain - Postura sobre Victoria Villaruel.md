@@ -26,12 +26,12 @@ presentarla como una política íntegra, principista e institucionalista.
 Esta nota documenta exclusivamente lo que ÉL opina/argumenta sobre
 Villaruel en esta columna puntual. Para investigación general sobre
 Victoria Villaruel (biografía, controversias, poder político), ver
-[[Victoria Villaruel - Índice]] (carpeta separada de la Bóveda) — no se
+[Victoria Villaruel - Índice](Victoria%20Villaruel%20-%20Índice.md) (carpeta separada de la Bóveda) — no se
 duplica ese contenido acá.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Frases y Posicionamiento]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md)
 
 ## 🔗 Fuentes
 - [El Diario Exterior](https://eldiarioexterior.com/inapelables-51-segundos-de-victoria-villarroel/)

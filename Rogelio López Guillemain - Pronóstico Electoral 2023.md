@@ -22,8 +22,8 @@ Descarta otras opciones y anticipa un balotaje entre "Patricia
 Bullrich o Javier Milei".
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Posición sobre Milei y Economía]] (su
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Posición sobre Milei y Economía](Rogelio%20López%20Guillemain%20-%20Posición%20sobre%20Milei%20y%20Economía.md) (su
   pronóstico posterior para las elecciones 2025)
 
 ## 🔗 Fuentes

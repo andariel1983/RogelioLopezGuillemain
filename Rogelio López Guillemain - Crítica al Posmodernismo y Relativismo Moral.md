@@ -32,8 +32,8 @@ superficial e instantáneo y desconecta a las personas de su comunidad e
 historia.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Frases y Posicionamiento]] (ya cubre su
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md) (ya cubre su
   crítica a lo "políticamente correcto", eje hermano de este)
 
 ## 🔗 Fuentes

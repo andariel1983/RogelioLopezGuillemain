@@ -26,8 +26,8 @@ aceptado, Don Juan Manuel iba a entregar parte de nuestra soberanía".
 - "Seguiremos siendo como Nación, apenas unos adolescentes." — cierre.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Frases y Posicionamiento]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md)
 
 ## 🔗 Fuentes
 - [El Diario Exterior](https://eldiarioexterior.com/trampa-soberania/)

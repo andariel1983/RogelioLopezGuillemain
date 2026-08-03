@@ -20,9 +20,9 @@
 - Historia y política argentina desde perspectiva liberal.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Fundación Liberar]]
-- [[Rogelio López Guillemain - Libros]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Fundación Liberar](Rogelio%20López%20Guillemain%20-%20Fundación%20Liberar.md)
+- [Rogelio López Guillemain - Libros](Rogelio%20López%20Guillemain%20-%20Libros.md)
 
 ## 🔗 Fuentes
 - [Canal de YouTube](https://www.youtube.com/channel/UCHBi2XYWkaxKuHlb2TaKxBA)

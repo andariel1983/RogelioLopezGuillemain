@@ -15,9 +15,9 @@
   Historia".
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Libros]]
-- [[Rogelio López Guillemain - Fundación Liberar]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Libros](Rogelio%20López%20Guillemain%20-%20Libros.md)
+- [Rogelio López Guillemain - Fundación Liberar](Rogelio%20López%20Guillemain%20-%20Fundación%20Liberar.md)
 
 ## 🔗 Fuentes
 - [Rogelio López Guillemain: cirujano y escritor — El Cordillerano](https://www.elcordillerano.com.ar/noticias/2023/11/25/176077-rogelio-lopez-guillemain-cirujano-y-escritor)

@@ -14,9 +14,9 @@
 - Presentaciones vinculadas a Fundación Atlas 1853.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Biografía]]
-- [[Rogelio López Guillemain - Presencia Mediática y Redes]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Biografía](Rogelio%20López%20Guillemain%20-%20Biografía.md)
+- [Rogelio López Guillemain - Presencia Mediática y Redes](Rogelio%20López%20Guillemain%20-%20Presencia%20Mediática%20y%20Redes.md)
 
 ## 🔗 Fuentes
 - [El imperio de la decadencia argentina — Libertatis Libros](https://libertatislibros.com.ar/productos/el-imperio-de-la-decadencia-argentina-rogelio-lopez-guillemain/)

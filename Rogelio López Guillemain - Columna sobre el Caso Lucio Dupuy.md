@@ -30,8 +30,8 @@ inconsistencia: rigidez con menores en adopción, benevolencia con
 criminales.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Frases y Posicionamiento]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md)
 
 ## 🔗 Fuentes
 - [¿Por qué "invisibilizan" a Lucio? — Notiar](https://www.notiar.com.ar/index.php/mas/informacion-general/123682-por-que-invisibilizan-a-lucio-por-rogelio-lopez-guillemain)

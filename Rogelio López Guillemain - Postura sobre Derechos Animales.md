@@ -26,8 +26,8 @@ jurídico.
   de esta movida?"
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Crítica al Posmodernismo y Relativismo Moral]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Crítica al Posmodernismo y Relativismo Moral](Rogelio%20López%20Guillemain%20-%20Crítica%20al%20Posmodernismo%20y%20Relativismo%20Moral.md)
 
 ## 🔗 Fuentes
 - [El Diario Exterior](https://eldiarioexterior.com/derechos-de-los-seres-sintientes-y-mas/)

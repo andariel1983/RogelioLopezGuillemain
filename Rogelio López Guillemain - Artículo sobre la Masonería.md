@@ -35,8 +35,8 @@ sugiera afiliación personal suya — cualquier lectura en ese sentido
 sería especulación no respaldada.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Fundación Liberar]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Fundación Liberar](Rogelio%20López%20Guillemain%20-%20Fundación%20Liberar.md)
 
 ## 🔗 Fuentes
 - [Fundación LiberAr (2021)](https://fundacionliberar.home.blog/2021/08/17/san-martin-la-independencia-y-la-masoneria-historia-confidencial/)

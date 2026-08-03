@@ -14,9 +14,9 @@ propia citada en su perfil de autor de la fundación).
 - Política argentina contemporánea.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Biografía]]
-- [[Rogelio López Guillemain - Presencia Mediática y Redes]] (también
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Biografía](Rogelio%20López%20Guillemain%20-%20Biografía.md)
+- [Rogelio López Guillemain - Presencia Mediática y Redes](Rogelio%20López%20Guillemain%20-%20Presencia%20Mediática%20y%20Redes.md) (también
   participa de Fundación Atlas 1853, entidad distinta)
 
 ## 🔗 Fuentes
@@ -31,6 +31,6 @@ propia citada en su perfil de autor de la fundación).
   de la fundación. Se encontró que sí es "Director" de otra institución
   (el Centro de Formación en Cirugía del Hospital Domingo Funes,
   reconocido por CONEAU) — ver
-  [[Rogelio López Guillemain - Actividad Profesional y Académica]].
+  [Rogelio López Guillemain - Actividad Profesional y Académica](Rogelio%20López%20Guillemain%20-%20Actividad%20Profesional%20y%20Académica.md).
   Probable confusión de cargos entre ambas instituciones. Sigue sin
   confirmarse un cargo directivo en Fundación LiberAr específicamente.

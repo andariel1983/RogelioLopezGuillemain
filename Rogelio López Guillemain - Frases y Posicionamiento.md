@@ -44,8 +44,8 @@ en lo simbólico-patrio. Recurso retórico distintivo: metáforas fuertes
 ("cadenas", "esclavos", "huérfanos", "prisionero").
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Fundación Liberar]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Fundación Liberar](Rogelio%20López%20Guillemain%20-%20Fundación%20Liberar.md)
 
 ## 🔗 Fuentes
 - [La tiranía de lo políticamente correcto — La Prensa Panamá](https://www.prensa.com/opinion/politicamente-correcto-Rogelio-Lopez-Guillemain_0_4622537847.html)

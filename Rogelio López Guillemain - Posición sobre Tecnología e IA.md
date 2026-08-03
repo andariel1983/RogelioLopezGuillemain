@@ -28,11 +28,11 @@ lectura/escritura, la caligrafía, las calculadoras, la lectura digital
 Formar "individuos libres, independientes, criteriosos y éticos" que
 aprovechen la IA sin perder autonomía intelectual — coherente con su
 énfasis recurrente en pensamiento crítico y autoresponsabilidad (ver
-[[Rogelio López Guillemain - Frases y Posicionamiento]]).
+[Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md)).
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Frases y Posicionamiento]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Frases y Posicionamiento](Rogelio%20López%20Guillemain%20-%20Frases%20y%20Posicionamiento.md)
 
 ## 🔗 Fuentes
 - [Chau GZ, hola G.IA — InfoPilar](https://infopilar.com.ar/columnistas/chau-gz-hola-g-ia/)

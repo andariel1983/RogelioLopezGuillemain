@@ -29,8 +29,8 @@ sirenas del poder".
   y ambigua" en el texto del Pacto.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Posición sobre Milei y Economía]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Posición sobre Milei y Economía](Rogelio%20López%20Guillemain%20-%20Posición%20sobre%20Milei%20y%20Economía.md)
 
 ## 🔗 Fuentes
 - [El Diario Exterior](https://eldiarioexterior.com/que-esconde-el-pacto-de-mayo/)

@@ -27,8 +27,8 @@ Cabrera), bajo la marca "DocRogelio". Servicios: implantes mamarios,
 lifting facial, liposucción, entre otros.
 
 ## 🔁 Relación con otras notas
-- [[Rogelio López Guillemain - Índice]]
-- [[Rogelio López Guillemain - Biografía]]
+- [Rogelio López Guillemain - Índice](Rogelio%20López%20Guillemain%20-%20Índice.md)
+- [Rogelio López Guillemain - Biografía](Rogelio%20López%20Guillemain%20-%20Biografía.md)
 
 ## 🔗 Fuentes
 - [SACPER — Buscador de Cirujano Certificado](https://www.sacper.org.ar/miembros/user/990/)
